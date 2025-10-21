@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/beige"
+    android:gravity="center"
+    android:padding="32dp">
+
+    <!-- Logo AURA -->
+    <ImageView
+        android:id="@+id/logo"
+        android:layout_width="194dp"
+        android:layout_height="178dp"
+        android:layout_marginBottom="40dp"
+        android:contentDescription="AURA Logo"
+        android:src="@drawable/aura" />
+
+
+    <!-- Slogan -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="60dp"
+        android:letterSpacing="0.08"
+        android:text="Breathe, Connect, Grow"
+        android:textColor="@color/brown"
+        android:textSize="16sp" />
+
+    <Button
+        android:id="@+id/btnLogin"
+        android:layout_width="280dp"
+        android:layout_height="52dp"
+        android:text="Login"
+        android:textColor="@color/beige"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:background="@color/brown"
+
+        android:layout_marginBottom="40dp" />
+
+    <!-- Bouton Sign up -->
+    <Button
+        android:id="@+id/btnSignUp"
+        android:layout_width="280dp"
+        android:layout_height="52dp"
+        android:text="sign up"
+        android:textColor="@color/beige"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:background="@color/brown"
+        android:layout_marginBottom="40dp" />
+
+</LinearLayout>
